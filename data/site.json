@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "person": {
+    "name": "Stijn van Nieulande",
+    "url": "https://stijn.dev",
+    "github": "https://github.com/Stijn-van-Nieulande",
+    "linkedin": "https://www.linkedin.com/in/stijn-van-nieulande-95b248a2/",
+    "discord": "stijn.dev"
+  },
+  "role": {
+    "title": "Full-stack software engineer",
+    "org": "NIXS Entertainment",
+    "place": "Breda",
+    "since": "2024-10"
+  },
+  "header": {
+    "pill": "hello world, from The Netherlands",
+    "hey": "Hey, I'm Stijn.",
+    "build": "I build",
+    "words": [
+      "Flutter apps",
+      "Java backends",
+      "Shopware shops",
+      "IDE plugins",
+      "tools nobody asked for"
+    ],
+    "chip": "Full-stack @ NIXS"
+  },
+  "seasonWindows": [
+    {
+      "season": "winter",
+      "from": "12-15",
+      "to": "03-05"
+    },
+    {
+      "season": "spring",
+      "from": "03-25",
+      "to": "05-15"
+    },
+    {
+      "season": "summer",
+      "from": "06-10",
+      "to": "08-25"
+    },
+    {
+      "season": "autumn",
+      "from": "09-25",
+      "to": "11-20"
+    }
+  ],
+  "intro": [
+    "I'm a full-stack developer at **NIXS Entertainment** in Breda. By day I build Flutter apps with a Supabase backend; in my spare time I tinker with Java, Shopware 6.7+, IDE plugins and the odd Raspberry Pi.",
+    "I love nature, listen to music while I work and have a slight addiction to watching things on YouTube."
+  ],
+  "now": [
+    "Building a multi-package Flutter app with a Supabase backend at work",
+    "Building Shopware 6.7+ webshops (goodbye, Magento)",
+    "Making my own tools: IDE plugins, CLIs and a Raspberry Pi dev display"
+  ],
+  "tools": [
+    "Java",
+    "Spring Boot",
+    "Flutter",
+    "Dart",
+    "Shopware 6.7+",
+    "Supabase",
+    "Vue.js",
+    "Nuxt.js",
+    "Node.js",
+    "TypeScript",
+    "PHP",
+    "Docker",
+    "Portainer",
+    "Kubernetes",
+    "C#",
+    "Strapi",
+    "Eleventy",
+    "Tailwind CSS"
+  ],
+  "toolsNote": "tools & tech I've worked with",
+  "discordNote": "Mention stijn.dev in your first message, otherwise I'll treat it as spam.",
+  "projects": [
+    {
+      "name": "Clockwise",
+      "status": "closed",
+      "url": null,
+      "description": "A desktop time tracker that lives in the system tray, auto-pauses when I walk away and backs up to Dropbox, because losing tracked hours is not an option.",
+      "tags": ["Java", "JavaFX", "SQLite"]
+    },
+    {
+      "name": "De Zingende Snaar",
+      "status": "closed",
+      "url": null,
+      "description": "A new Shopware webshop for a harp shop.",
+      "tags": ["Shopware 6.7+"]
+    },
+    {
+      "name": "Magento → Shopware sync",
+      "status": "closed",
+      "url": null,
+      "description": "A migration and sync tool that moves a shop with 4,000+ products from Magento 2 to Shopware 6.",
+      "tags": ["Java", "Spring Boot", "Shopware 6"]
+    },
+    {
+      "name": "Pi dev display",
+      "status": "closed",
+      "url": null,
+      "description": "A long 8.8\" touch screen on a Raspberry Pi that shows healthchecks, PRs waiting for review, the weather and Spotify controls.",
+      "tags": ["Raspberry Pi", "480×1920"]
+    }
+  ],
+  "projectsTotal": 8,
+  "projectsUrl": "https://stijn.dev/projects/"
+}

@@ -1,31 +1,44 @@
-name: Build README
+name: Build profile README
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+    paths-ignore: ["README.md", "assets/generated/**", "data/**"]
+  schedule:
+    - cron: "17 4 * * *" # daily, early morning in the Netherlands
+  repository_dispatch:
+    types: [website-updated] # sent by the stijndev.github.io deploy workflow
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout 🛎️
-        uses: actions/checkout@v2
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v2
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
         with:
-          node-version: '17'
-      - name: Install dependencies
-        run: npm ci
-      - name: Update README
-        run: |-
-          npm run build
-          cat README.md
-      - name: Commit and push if changed 🚀
-        run: |-
-          git diff
-          git config --global user.email "actions@users.noreply.github.com"
-          git config --global user.name "README-bot"
-          git add -A
-          git commit -m "Updated content" -a || exit 0
+          node-version-file: .nvmrc
+
+      - name: Generate images and README
+        run: npm run build
+        env:
+          # Own token, so private and organisation work is counted (numbers only, never names).
+          # Without it the built-in token is used and only public data is used.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/generated
+          git diff --cached --quiet || git commit -m "Update profile README"
           git push
