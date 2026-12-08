@@ -30,7 +30,7 @@ Besides my job, I spend a lot of time on the systems behind **De Zingende Snaar*
 
 ### GitHub, in numbers
 
-<img src="assets/generated/stats.svg?v=d82371a8" width="100%" alt="GitHub stats">
+<img src="assets/generated/stats.svg?v=dd0a51f8" width="100%" alt="GitHub stats">
 
 <img src="assets/generated/skyline.svg?v=1d052982" width="100%" alt="My contributions of the last year as a city skyline: one building per week">
 
