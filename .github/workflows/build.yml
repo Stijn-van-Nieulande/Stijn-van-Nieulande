@@ -30,9 +30,11 @@ jobs:
       - name: Generate images and README
         run: npm run build
         env:
-          # Own token, so private and organisation work is counted (numbers only, never names).
-          # Without it the built-in token is used and only public data is used.
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          # All repository secrets; every PROFILE_TOKEN_* is picked up automatically.
+          PROFILE_SECRETS: ${{ toJSON(secrets) }}
+          # All repository variables (PROFILE_OWNER_*, PROFILE_BRANCHES); secrets don't include these.
+          PROFILE_VARS: ${{ toJSON(vars) }}
+          # Fallback when there are no PROFILE_TOKEN_* secrets (public data only).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit if anything changed

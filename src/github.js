@@ -7,7 +7,7 @@
 // Turn on "Include private contributions on my profile" in your GitHub settings: then private work counts in the
 // totals for every token, and the per-owner tokens add the detail (which languages, how many repositories).
 
-import { ownerFor } from "./tokens.js";
+import { ownerFor, setting } from "./tokens.js";
 
 const API = "https://api.github.com/graphql";
 
@@ -98,7 +98,7 @@ query($uid: ID!, $after: String, $since: GitTimestamp!) {
 
 // Extra branches to count besides the default one (if they exist), e.g. PROFILE_BRANCHES=dev,develop,staging.
 // Per repository the branch with the most of my commits counts; adding them up would count merged commits twice.
-const BRANCHES = (process.env.PROFILE_BRANCHES || "dev,develop,development")
+const BRANCHES = (setting("PROFILE_BRANCHES") || "dev,develop,development")
   .split(",")
   .map((b) => b.trim())
   .filter((b) => /^[\w./-]+$/.test(b));

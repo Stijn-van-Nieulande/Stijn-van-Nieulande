@@ -17,9 +17,8 @@
 
 const PREFIX = "PROFILE_TOKEN_";
 
-/** Organisation login configured for a token (PROFILE_OWNER_<NAME>), from env, PROFILE_VARS or PROFILE_SECRETS. */
-export function ownerFor(tokenName, env = process.env) {
-  const key = `PROFILE_OWNER_${tokenName.replace(PREFIX, "")}`;
+/** A setting from env, PROFILE_VARS (repository variables) or PROFILE_SECRETS, in that order. */
+export function setting(key, env = process.env) {
   if (env[key]) return env[key];
   for (const source of [env.PROFILE_VARS, env.PROFILE_SECRETS]) {
     try {
@@ -28,6 +27,11 @@ export function ownerFor(tokenName, env = process.env) {
     } catch {}
   }
   return null;
+}
+
+/** Organisation login configured for a token (PROFILE_OWNER_<NAME>). */
+export function ownerFor(tokenName, env = process.env) {
+  return setting(`PROFILE_OWNER_${tokenName.replace(PREFIX, "")}`, env);
 }
 
 export function findTokens(env = process.env) {
