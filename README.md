@@ -1,6 +1,6 @@
 <!-- This file is generated. Edit the content on the website (stijndev.github.io), not here. -->
 
-<a href="https://stijn.dev"><img src="assets/generated/header.svg?v=b6d22bd6" width="100%" alt="Hey, I'm Stijn. I build Flutter apps, Java backends, Shopware shops, tools nobody asked for, migration tools, custom IDE plugins, websites, system integrations."></a>
+<a href="https://stijn.dev"><img src="assets/generated/header.svg?v=388c6579" width="100%" alt="Hey, I'm Stijn. I build Flutter apps, Java backends, Shopware shops, tools nobody asked for, migration tools, custom IDE plugins, websites, system integrations."></a>
 
 <p>
 <a href="https://stijn.dev"><img src="https://img.shields.io/badge/stijn.dev-6c35d6?style=for-the-badge&logoColor=white" alt="stijn.dev"></a>
@@ -30,9 +30,9 @@ Besides my job, I spend a lot of time on the systems behind **De Zingende Snaar*
 
 ### GitHub, in numbers
 
-<img src="assets/generated/stats.svg?v=cf29588e" width="100%" alt="GitHub stats">
+<img src="assets/generated/stats.svg?v=284ba0a1" width="100%" alt="GitHub stats">
 
-<img src="assets/generated/skyline.svg?v=225f227d" width="100%" alt="My contributions of the last year as a city skyline: one building per week">
+<img src="assets/generated/skyline.svg?v=1266c9e3" width="100%" alt="My contributions of the last year as a city skyline: one building per week">
 
 <sub>Almost all of my work happens in private repositories, so those are counted too where possible, but without names. Everything above is redrawn daily by a GitHub Action.</sub>
 
