@@ -30,9 +30,9 @@ Besides my job, I spend a lot of time on the systems behind **De Zingende Snaar*
 
 ### GitHub, in numbers
 
-<img src="assets/generated/stats.svg?v=4a6b418b" width="100%" alt="GitHub stats">
+<img src="assets/generated/stats.svg?v=234b34a3" width="100%" alt="GitHub stats">
 
-<img src="assets/generated/skyline.svg?v=e1f111da" width="100%" alt="My contributions of the last year as a city skyline: one building per week">
+<img src="assets/generated/skyline.svg?v=634cc6e4" width="100%" alt="My contributions of the last year as a city skyline: one building per week">
 
 <sub>Almost all of my work happens in private repositories, so those are counted too where possible, but without names. Everything above is redrawn daily by a GitHub Action.</sub>
 
